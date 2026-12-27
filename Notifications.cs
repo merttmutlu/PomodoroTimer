@@ -52,8 +52,4 @@ namespace Notifications
             notificationProcess.Start();
         }
     }
-
-
-    // TO DO class LinuxNotifier
-
 }

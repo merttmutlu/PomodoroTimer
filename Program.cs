@@ -33,10 +33,6 @@ else if(OperatingSystem.IsWindows())
 {
     WindowsNotifier.ShowCompletionAlert();
 }
-else if (OperatingSystem.IsLinux())
-{
-    //LinuxNotifier.ShowCompletionAlert();
-}
 else
 {
     Console.WriteLine("Operating system is not supported!");
