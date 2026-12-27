@@ -1,4 +1,4 @@
-﻿
+﻿using Notifications;
 
 int pomodoroLenghtMinutes = 1;
 
@@ -24,4 +24,16 @@ for (int remaining = pomodoroLenghtMinutes * 60; remaining > 0; remaining--)
     await Task.Delay(1000);
 }
 
-Console.WriteLine("\nRelax little bit!");
+
+if (OperatingSystem.IsMacOS())
+{
+    MacOSNotifier.ShowCompletionAlert();
+}
+else if(OperatingSystem.IsWindows())
+{
+    WindowsNotifier.ShowCompletionAlert();
+}
+else
+{
+    Console.WriteLine("Operating system is not supported!");
+}
